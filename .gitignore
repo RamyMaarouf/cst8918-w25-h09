@@ -1,0 +1,11 @@
+# Terraform local state and plugins
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Kubernetes secrets
+kubeconfig
+
+# OS files
+.DS_Store
